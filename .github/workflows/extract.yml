@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'cbt-gaikoku-github-live.zip'
       - 'cbt-gaikoku.zip'
-      - '.github/workflows/extract.yml'
 permissions:
   contents: write
 jobs:
@@ -12,11 +12,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract cbt-gaikoku.zip to repository root
+      - name: Extract zip to repository root
         run: |
           python3 - <<'PY'
           import zipfile, pathlib, shutil
-          zpath = pathlib.Path('cbt-gaikoku.zip')
+          candidates = [pathlib.Path('cbt-gaikoku-github-live.zip'), pathlib.Path('cbt-gaikoku.zip')]
+          zpath = next((p for p in candidates if p.exists()), None)
+          if zpath is None:
+              raise SystemExit('zip tidak ditemukan')
+          print('zip:', zpath)
+          root = pathlib.Path.cwd().resolve()
           with zipfile.ZipFile(zpath) as z:
               names = [n for n in z.namelist() if n and not n.startswith('__MACOSX/') and not n.endswith('/.DS_Store') and n != '.DS_Store']
               files = [n for n in names if not n.endswith('/')]
@@ -29,9 +34,11 @@ jobs:
               print('files:', len(files), 'strip prefix:', repr(prefix))
               for n in files:
                   rel = n[len(prefix):] if prefix else n
-                  if not rel or rel.startswith('.git/'):
+                  if not rel or rel.startswith('.git/') or rel.startswith('.github/'):
                       continue
-                  dest = pathlib.Path(rel)
+                  dest = (root / rel).resolve()
+                  if root not in dest.parents:
+                      raise SystemExit('path tidak aman: ' + n)
                   dest.parent.mkdir(parents=True, exist_ok=True)
                   with z.open(n) as src, open(dest, 'wb') as out:
                       shutil.copyfileobj(src, out)
@@ -47,6 +54,6 @@ jobs:
           if git diff --cached --quiet; then
             echo 'No changes'
           else
-            git commit -m 'Extract cbt-gaikoku.zip'
+            git commit -m 'Extract live zip to root'
             git push
           fi
