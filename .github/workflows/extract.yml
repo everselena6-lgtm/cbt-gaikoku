@@ -1,0 +1,52 @@
+name: Extract zip
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'cbt-gaikoku.zip'
+      - '.github/workflows/extract.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract cbt-gaikoku.zip to repository root
+        run: |
+          python3 - <<'PY'
+          import zipfile, pathlib, shutil
+          zpath = pathlib.Path('cbt-gaikoku.zip')
+          with zipfile.ZipFile(zpath) as z:
+              names = [n for n in z.namelist() if n and not n.startswith('__MACOSX/') and not n.endswith('/.DS_Store') and n != '.DS_Store']
+              files = [n for n in names if not n.endswith('/')]
+              tops = {n.split('/')[0] for n in files}
+              prefix = ''
+              if len(tops) == 1:
+                  top = next(iter(tops))
+                  if all(n.startswith(top + '/') for n in files):
+                      prefix = top + '/'
+              print('files:', len(files), 'strip prefix:', repr(prefix))
+              for n in files:
+                  rel = n[len(prefix):] if prefix else n
+                  if not rel or rel.startswith('.git/'):
+                      continue
+                  dest = pathlib.Path(rel)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(n) as src, open(dest, 'wb') as out:
+                      shutil.copyfileobj(src, out)
+                  print('extracted', rel)
+          PY
+          ls -la
+          test -f index.html && echo 'index.html OK' || echo 'NO index.html at root'
+      - name: Commit extracted files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'No changes'
+          else
+            git commit -m 'Extract cbt-gaikoku.zip'
+            git push
+          fi
