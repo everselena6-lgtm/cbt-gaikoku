@@ -1,0 +1,802 @@
+[
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何を持っていますか。",
+  "options": [
+   "切符です。",
+   "地図です。",
+   "パスポートです。",
+   "財布です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: パスポートです — perempuan dewasa di bandara memegang buku biru paspor; パスポート berarti paspor untuk ke luar negeri. Salah: 切符です — tiket berbentuk kertas/kartu tipis; 地図です — peta lembaran besar; 財布です — dompet, yang dipegang buku paspor.",
+  "image": "assets/img/gaikoku-gambar-01.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何色のかばんを持っていますか。",
+  "options": [
+   "赤いかばんです。",
+   "青いかばんです。",
+   "黒いかばんです。",
+   "白いかばんです。"
+  ],
+  "answer": 0,
+  "explanation": "Benar: 赤いかばんです — koper besar yang ditarik laki-laki itu berwarna merah; 赤い berarti merah. Salah: 青いかばんです — biru; 黒いかばんです — hitam; 白いかばんです — putih, warna kopernya jelas merah.",
+  "image": "assets/img/gaikoku-gambar-02.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "これは何ですか。",
+  "options": [
+   "船です。",
+   "飛行機です。",
+   "電車です。",
+   "バスです。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 飛行機です — kendaraan bersayap terbang di langit adalah pesawat; 飛行機（ひこうき）berarti pesawat terbang. Salah: 船です — kapal di air; 電車です — kereta di rel; バスです — bus di jalan.",
+  "image": "assets/img/gaikoku-gambar-03.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "机の上にある丸いものは何ですか。",
+  "options": [
+   "時計です。",
+   "眼鏡です。",
+   "ノートです。",
+   "地球儀です。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 地球儀です — bola bergambar benua di atas meja adalah globe; 地球儀（ちきゅうぎ）berarti globe/bola dunia. Salah: 時計です — jam penunjuk waktu; 眼鏡です — kacamata kecil di sampingnya; ノートです — buku catatan cokelat di meja.",
+  "image": "assets/img/gaikoku-gambar-04.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人たちは何をしていますか。",
+  "options": [
+   "切符を買っています。",
+   "お金を替えています。",
+   "手紙を出しています。",
+   "荷物を送っています。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: お金を替えています — tangan menyerahkan uang dolar di loket penukaran uang; お金を替える berarti menukar uang. Salah: 切符を買っています — tidak ada tiket; 手紙を出しています — tidak ada surat; 荷物を送っています — tidak ada paket barang.",
+  "image": "assets/img/gaikoku-gambar-05.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人はどこで働いていますか。",
+  "options": [
+   "学校です。",
+   "病院です。",
+   "ホテルです。",
+   "駅です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: ホテルです — perempuan dewasa berjas berdiri di belakang meja resepsionis dengan kunci kamar di dinding; ホテル berarti hotel. Salah: 学校です — sekolah; 病院です — rumah sakit; 駅です — stasiun, latarnya meja resepsionis hotel.",
+  "image": "assets/img/gaikoku-gambar-06.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何を持っていますか。",
+  "options": [
+   "切符を持っています。",
+   "パスポートを持っています。",
+   "地図を持っています。",
+   "傘を持っています。"
+  ],
+  "answer": 0,
+  "explanation": "Benar: 切符を持っています — laki-laki di peron stasiun memegang kartu tiket kecil; 切符（きっぷ）berarti tiket. Salah: パスポートを持っています — paspor berbentuk buku; 地図を持っています — peta lembaran besar; 傘を持っています — tidak ada payung.",
+  "image": "assets/img/gaikoku-gambar-07.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何をしていますか。",
+  "options": [
+   "本を読んでいます。",
+   "歌を歌っています。",
+   "電話で話しています。",
+   "写真を撮っています。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 写真を撮っています — perempuan itu mengarahkan kamera ke menara jam landmark kota; 写真を撮る berarti mengambil foto. Salah: 本を読んでいます — tidak ada buku; 歌を歌っています — mulut tertutup di belakang kamera; 電話で話しています — yang dipegang kamera, bukan telepon.",
+  "image": "assets/img/gaikoku-gambar-08.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "これは何ですか。",
+  "options": [
+   "赤いバスです。",
+   "黄色いタクシーです。",
+   "青い電車です。",
+   "白い飛行機です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 黄色いタクシーです — mobil kuning bertanda taksi di atapnya melintas di kota luar negeri; 黄色い berarti kuning. Salah: 赤いバスです — bus merah besar; 青い電車です — kereta biru di rel; 白い飛行機です — pesawat putih bersayap.",
+  "image": "assets/img/gaikoku-gambar-09.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "ここはどんな店ですか。",
+  "options": [
+   "薬屋です。",
+   "本屋です。",
+   "お土産屋です。",
+   "パン屋です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: お土産屋です — rak penuh gantungan kunci dan kartu pos khas toko oleh-oleh; お土産（おみやげ）berarti oleh-oleh. Salah: 薬屋です — toko obat; 本屋です — toko buku; パン屋です — toko roti, barangnya suvenir wisata.",
+  "image": "assets/img/gaikoku-gambar-10.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何を食べていますか。",
+  "options": [
+   "ピザを食べています。",
+   "寿司を食べています。",
+   "カレーを食べています。",
+   "ラーメンを食べています。"
+  ],
+  "answer": 0,
+  "explanation": "Benar: ピザを食べています — perempuan itu menggigit sepotong pizza dari piring pizza utuh di restoran; ピザ berarti pizza. Salah: 寿司を食べています — sushi nasi ikan; カレーを食べています — kari berkuah; ラーメンを食べています — mi dalam mangkuk.",
+  "image": "assets/img/gaikoku-gambar-11.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "ここはどこですか。",
+  "options": [
+   "山です。",
+   "川です。",
+   "森です。",
+   "海です。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 海です — pantai berpasir dengan payung dan laut biru luas; 海（うみ）berarti laut. Salah: 山です — gunung tinggi; 川です — sungai mengalir; 森です — hutan pepohonan rapat.",
+  "image": "assets/img/gaikoku-gambar-12.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "これは何ですか。",
+  "options": [
+   "海です。",
+   "雪の山です。",
+   "砂漠です。",
+   "島です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 雪の山です — puncak gunung tertutup salju putih; 雪（ゆき）berarti salju dan 山（やま）berarti gunung. Salah: 海です — laut berair luas; 砂漠です — gurun pasir panas; 島です — pulau dikelilingi air.",
+  "image": "assets/img/gaikoku-gambar-13.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "これは何ですか。",
+  "options": [
+   "電車です。",
+   "タクシーです。",
+   "バスです。",
+   "船です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: バスです — kendaraan besar biru-kuning berjendela banyak untuk penumpang adalah bus wisata; バス berarti bus. Salah: 電車です — kereta berjalan di rel; タクシーです — mobil kecil; 船です — kapal di air.",
+  "image": "assets/img/gaikoku-gambar-14.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何をかけていますか。",
+  "options": [
+   "サングラスをかけています。",
+   "眼鏡をかけています。",
+   "時計をかけています。",
+   "マフラーをかけています。"
+  ],
+  "answer": 0,
+  "explanation": "Benar: サングラスをかけています — laki-laki bertopi wisatawan memakai kacamata hitam; サングラス berarti kacamata hitam. Salah: 眼鏡をかけています — kacamata bening biasa; 時計をかけています — jam tidak dipakai di mata; マフラーをかけています — tidak ada syal di lehernya.",
+  "image": "assets/img/gaikoku-gambar-15.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "天気はどうですか。",
+  "options": [
+   "雪が降っています。",
+   "風が強いです。",
+   "晴れています。",
+   "雨が降っています。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 雨が降っています — perempuan berpayung biru berjalan di jalan basah saat hujan; 雨（あめ）berarti hujan. Salah: 雪が降っています — salju putih; 風が強いです — angin kencang tanpa hujan; 晴れています — cerah, langitnya gelap berhujan.",
+  "image": "assets/img/gaikoku-gambar-16.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 1 · Kosakata Gambar",
+  "text": "この人は何を見ていますか。",
+  "options": [
+   "手紙です。",
+   "地図です。",
+   "新聞です。",
+   "辞書です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 地図です — dua tangan membuka lembaran peta kota bergaris jalan dan sungai; 地図（ちず）berarti peta. Salah: 手紙です — surat berisi tulisan; 新聞です — koran berita; 辞書です — kamus tebal.",
+  "image": "assets/img/gaikoku-gambar-17.jpg",
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Poster",
+  "text": "何の会ですか。",
+  "options": [
+   "英語のクラスです。",
+   "外国旅行の相談会です。",
+   "音楽の会です。",
+   "料理のクラスです。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 外国旅行の相談会です — baris pertama poster menulis 外国旅行の相談会 (acara konsultasi perjalanan luar negeri). Salah: 英語のクラスです — kelas bahasa Inggris; 音楽の会です — acara musik; 料理のクラスです — kelas memasak.",
+  "image": "assets/img/gaikoku-poster.jpg",
+  "passage": "外国旅行の相談会\n日曜日 午前10時から\n参加は無料です\n地図を持ってきてください",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Poster",
+  "text": "会はいつですか。",
+  "options": [
+   "土曜日の午前10時です。",
+   "日曜日の午後10時です。",
+   "日曜日の午前10時です。",
+   "月曜日の午前10時です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 日曜日の午前10時です — poster menulis 日曜日 午前10時から (Minggu mulai jam 10 pagi). Salah: 土曜日の午前10時です — harinya Minggu; 日曜日の午後10時です — pagi, bukan malam; 月曜日の午前10時です — hari Senin tidak tertulis.",
+  "image": "assets/img/gaikoku-poster.jpg",
+  "passage": "外国旅行の相談会\n日曜日 午前10時から\n参加は無料です\n地図を持ってきてください",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Poster",
+  "text": "参加のお金はいくらですか。",
+  "options": [
+   "500円です。",
+   "1000円です。",
+   "300円です。",
+   "無料です。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 無料です — poster menulis 参加は無料です, artinya ikut gratis. Salah: 500円です、1000円です、300円です — tidak ada harga di poster.",
+  "image": "assets/img/gaikoku-poster.jpg",
+  "passage": "外国旅行の相談会\n日曜日 午前10時から\n参加は無料です\n地図を持ってきてください",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Poster",
+  "text": "何を持ってきてくださいと言っていますか。",
+  "options": [
+   "パスポートです。",
+   "かばんです。",
+   "辞書です。",
+   "地図です。"
+  ],
+  "answer": 3,
+  "explanation": "Benar: 地図です — poster meminta 地図を持ってきてください (tolong bawa peta). Salah: パスポートです — paspor tidak diminta; かばんです — tas tidak disebut; 辞書です — kamus tidak tertulis.",
+  "image": "assets/img/gaikoku-poster.jpg",
+  "passage": "外国旅行の相談会\n日曜日 午前10時から\n参加は無料です\n地図を持ってきてください",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "サリさんはいつ外国へ旅行しますか。",
+  "options": [
+   "来週です。",
+   "来月です。",
+   "去年です。",
+   "明日です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 来月 — teks 来月、初めて外国へ旅行します (bulan depan pertama kali ke luar negeri). Salah: 来週 minggu depan; 去年 tahun lalu; 明日 besok.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "サリさんは何で東京へ行きますか。",
+  "options": [
+   "船です。",
+   "バスです。",
+   "飛行機です。",
+   "電車です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 飛行機 — teks 飛行機で東京へ行きます (naik pesawat ke Tokyo). Salah: 船 kapal; バス bus; 電車 kereta, tidak disebut untuk perjalanan ke Tokyo.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "ホテルに何泊しますか。",
+  "options": [
+   "一泊です。",
+   "二泊です。",
+   "三泊です。",
+   "四泊です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 三泊 — teks ホテルに三泊します (menginap tiga malam). Salah: 一泊 satu malam; 二泊 dua malam; 四泊 empat malam.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "昼は何を見ますか。",
+  "options": [
+   "映画です。",
+   "美術館や公園です。",
+   "海です。",
+   "山です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 美術館や公園 — teks 昼は美術館や公園を見て (siang melihat museum dan taman). Salah: 映画 film; 海 laut; 山 gunung tidak disebut.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "お土産に何を買いたいですか。",
+  "options": [
+   "帽子です。",
+   "かばんです。",
+   "マフラーです。",
+   "時計です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: マフラー — teks 家族へのお土産に日本のマフラーを買いたいです (syal untuk keluarga). Salah: 帽子 topi; かばん tas; 時計 jam tidak disebut.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 2 · Dokkai Paragraf",
+  "text": "どうしてコートを持っていきますか。",
+  "options": [
+   "日本は暑いからです。",
+   "日本は寒いからです。",
+   "雨が多いからです。",
+   "友達にあげるからです。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 日本は寒いから — teks 日本は寒いですから、温かいコートも持っていきます (karena Jepang dingin). Salah: 日本は暑いから kebalikannya; 雨が多いから hujan tidak disebut; 友達にあげるから mantel untuk dirinya.",
+  "image": null,
+  "passage": "サリさんは来月、初めて外国へ旅行します。インドネシアから飛行機で東京へ行きます。東京では駅の近くのホテルに三泊します。昼は美術館や公園を見て、夜は友達と晩ご飯を食べます。家族へのお土産に日本のマフラーを買いたいです。日本は寒いですから、温かいコートも持っていきます。旅行の前に、少し日本語を勉強しています。",
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：すみません、両替はどこですか。\nB：＿＿＿、あちらの右です。",
+  "options": [
+   "あのう",
+   "じゃあ",
+   "でも",
+   "それから"
+  ],
+  "answer": 0,
+  "explanation": "Benar: あのう — pembuka sopan saat menunjukkan arah tempat penukaran uang.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：明日、一緒に美術館へ行きませんか。\nB：いいですね。＿＿＿行きましょう。",
+  "options": [
+   "あまり",
+   "たぶん",
+   "ぜんぜん",
+   "ぜひ"
+  ],
+  "answer": 3,
+  "explanation": "Benar: ぜひ — ajakan ke museum diterima dengan senang hati.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：この荷物、重いですね。\nB：手伝いましょうか。\nA：＿＿＿、お願いします。",
+  "options": [
+   "いってきます",
+   "すみません",
+   "おかげさまで",
+   "ただいま"
+  ],
+  "answer": 1,
+  "explanation": "Benar: すみません — terima kasih sekaligus minta maaf merepotkan soal koper berat.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：旅行はどうでしたか。\nB：＿＿＿、とても楽しかったです。",
+  "options": [
+   "ごちそうさま",
+   "おやすみなさい",
+   "いらっしゃいませ",
+   "おかげさまで"
+  ],
+  "answer": 3,
+  "explanation": "Benar: おかげさまで — berkat doa/bantuan Anda, perjalanan menyenangkan.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：もうチェックインしましたか。\nB：いいえ、＿＿＿していません。",
+  "options": [
+   "よく",
+   "いつも",
+   "まだ",
+   "もう"
+  ],
+  "answer": 2,
+  "explanation": "Benar: まだ〜していません — belum check-in.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：このマフラー、似合いますね。\nB：＿＿＿。母へのお土産です。",
+  "options": [
+   "ありがとうございます",
+   "おめでとうございます",
+   "いってらっしゃい",
+   "いただきます"
+  ],
+  "answer": 0,
+  "explanation": "Benar: ありがとうございます — menjawab pujian syal yang cocok.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：バスは十時に出ます。\nB：分かりました。＿＿＿行きます。",
+  "options": [
+   "すぐ",
+   "あまり",
+   "なかなか",
+   "ぜんぜん"
+  ],
+  "answer": 0,
+  "explanation": "Benar: すぐ — segera pergi sebelum bus berangkat jam sepuluh.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 3 · Kaiwa",
+  "text": "A：頭が痛いです。\nB：＿＿＿。ホテルで休んでください。",
+  "options": [
+   "おめでとう",
+   "お大事に",
+   "いってらっしゃい",
+   "いただきます"
+  ],
+  "answer": 1,
+  "explanation": "Benar: お大事に — semoga lekas sembuh, istirahat di hotel.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 1 · Bandara",
+  "text": "飛行機は何時ごろ出発しますか。",
+  "options": [
+   "十時です。",
+   "十時半です。",
+   "十一時ごろです。",
+   "十一時半です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 十一時ごろ — jadwal awal 十時半 tetapi terlambat tiga puluh menit, berangkat sekitar jam sebelas. Jebakan: 十時半 adalah jadwal sebelum terlambat.",
+  "image": "assets/img/situasi-bandara.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-1-bandara.mp3",
+  "transcript": "すみません、東京行きの飛行機は何時ですか。\n十時半です。でも、今日は少し遅れています。\n何分ぐらい遅れますか。\n三十分ぐらいです。十一時ごろ出発します。\nありがとうございます。待つところはどこですか。\nあちらの椅子です。パスポートを見せてください。\nはい、どうぞ。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 1 · Bandara",
+  "text": "飛行機は何分ぐらい遅れますか。",
+  "options": [
+   "十分ぐらいです。",
+   "二十分ぐらいです。",
+   "三十分ぐらいです。",
+   "一時間ぐらいです。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 三十分ぐらい — petugas bilang terlambat sekitar tiga puluh menit.",
+  "image": "assets/img/situasi-bandara.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-1-bandara.mp3",
+  "transcript": "すみません、東京行きの飛行機は何時ですか。\n十時半です。でも、今日は少し遅れています。\n何分ぐらい遅れますか。\n三十分ぐらいです。十一時ごろ出発します。\nありがとうございます。待つところはどこですか。\nあちらの椅子です。パスポートを見せてください。\nはい、どうぞ。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 1 · Bandara",
+  "text": "女の人は何を見せますか。",
+  "options": [
+   "切符です。",
+   "パスポートです。",
+   "地図です。",
+   "鍵です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: パスポート — petugas meminta パスポートを見せてください dan ia menyerahkannya.",
+  "image": "assets/img/situasi-bandara.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-1-bandara.mp3",
+  "transcript": "すみません、東京行きの飛行機は何時ですか。\n十時半です。でも、今日は少し遅れています。\n何分ぐらい遅れますか。\n三十分ぐらいです。十一時ごろ出発します。\nありがとうございます。待つところはどこですか。\nあちらの椅子です。パスポートを見せてください。\nはい、どうぞ。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 2 · Hotel",
+  "text": "男の人は何泊しますか。",
+  "options": [
+   "一泊です。",
+   "二泊です。",
+   "三泊です。",
+   "五泊です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 二泊 — tamu bilang 二泊お願いします (dua malam). Jebakan: 五階 adalah lantai kamar, bukan jumlah malam.",
+  "image": "assets/img/situasi-hotel.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-2-hotel.mp3",
+  "transcript": "いらっしゃいませ。予約はありますか。\nはい、サトウです。二泊お願いします。\n朝ご飯は七時から九時までです。部屋は五階です。\n部屋にインターネットはありますか。\nはい、無料です。鍵はこれです。\nありがとうございます。チェックアウトは何時ですか。\n十一時です。ゆっくり休んでください。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 2 · Hotel",
+  "text": "朝ご飯は何時から何時までですか。",
+  "options": [
+   "六時から八時までです。",
+   "七時から九時までです。",
+   "七時から十時までです。",
+   "八時から十時までです。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 七時から九時まで — sarapan jam tujuh sampai sembilan.",
+  "image": "assets/img/situasi-hotel.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-2-hotel.mp3",
+  "transcript": "いらっしゃいませ。予約はありますか。\nはい、サトウです。二泊お願いします。\n朝ご飯は七時から九時までです。部屋は五階です。\n部屋にインターネットはありますか。\nはい、無料です。鍵はこれです。\nありがとうございます。チェックアウトは何時ですか。\n十一時です。ゆっくり休んでください。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 2 · Hotel",
+  "text": "チェックアウトは何時ですか。",
+  "options": [
+   "十時です。",
+   "十時半です。",
+   "十一時です。",
+   "十二時です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 十一時 — resepsionis menjawab check-out jam sebelas.",
+  "image": "assets/img/situasi-hotel.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-2-hotel.mp3",
+  "transcript": "いらっしゃいませ。予約はありますか。\nはい、サトウです。二泊お願いします。\n朝ご飯は七時から九時までです。部屋は五階です。\n部屋にインターネットはありますか。\nはい、無料です。鍵はこれです。\nありがとうございます。チェックアウトは何時ですか。\n十一時です。ゆっくり休んでください。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 3 · Toko Oleh-oleh",
+  "text": "女の人はいくら払いますか。",
+  "options": [
+   "二千円です。",
+   "二千四百円です。",
+   "三千円です。",
+   "三千四百円です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 二千四百円 — harga sale, bukan harga awal 三千円.",
+  "image": "assets/img/situasi-oleholeh.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-3-oleholeh.mp3",
+  "transcript": "このマフラーはいくらですか。\n三千円です。あ、今日はセールで二千四百円です。\n母へのお土産にしたいです。赤いのはありますか。\n赤いのは昨日売れてしまいました。青と白があります。\nじゃあ、青いマフラーにします。\nありがとうございます。袋に入れますか。\nはい、お願いします。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 3 · Toko Oleh-oleh",
+  "text": "女の人は何色のマフラーを買いますか。",
+  "options": [
+   "赤です。",
+   "白です。",
+   "青です。",
+   "黒です。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: 青 — merah habis terjual kemarin, ia memilih biru. Jebakan: merah disebut tetapi tidak ada.",
+  "image": "assets/img/situasi-oleholeh.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-3-oleholeh.mp3",
+  "transcript": "このマフラーはいくらですか。\n三千円です。あ、今日はセールで二千四百円です。\n母へのお土産にしたいです。赤いのはありますか。\n赤いのは昨日売れてしまいました。青と白があります。\nじゃあ、青いマフラーにします。\nありがとうございます。袋に入れますか。\nはい、お願いします。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 4 · Stasiun",
+  "text": "男の人は何で美術館へ行きますか。",
+  "options": [
+   "電車です。",
+   "タクシーです。",
+   "バスです。",
+   "歩いて行きます。"
+  ],
+  "answer": 2,
+  "explanation": "Benar: バス — naik bus dari depan stasiun lima belas menit; kereta bisa tetapi jalan dua puluh menit dari stasiun.",
+  "image": "assets/img/situasi-stasiun.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-4-stasiun.mp3",
+  "transcript": "すみません、美術館へはどうやって行きますか。\n駅の前からバスに乗ってください。十五分ぐらいです。\nバス代はいくらですか。\n二百円です。電車でも行けますが、駅から歩いて二十分です。\nじゃあ、バスで行きます。ありがとうございました。\nいいえ、気をつけて行ってください。"
+ },
+ {
+  "section": "Sesi 4 · Choukai Situasi 4 · Stasiun",
+  "text": "バス代はいくらですか。",
+  "options": [
+   "百円です。",
+   "二百円です。",
+   "三百円です。",
+   "五百円です。"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 二百円 — ongkos bus dua ratus yen.",
+  "image": "assets/img/situasi-stasiun.jpg",
+  "passage": null,
+  "audio": "assets/audio/choukai-4-stasiun.mp3",
+  "transcript": "すみません、美術館へはどうやって行きますか。\n駅の前からバスに乗ってください。十五分ぐらいです。\nバス代はいくらですか。\n二百円です。電車でも行けますが、駅から歩いて二十分です。\nじゃあ、バスで行きます。ありがとうございました。\nいいえ、気をつけて行ってください。"
+ },
+ {
+  "section": "Sesi 5 · Fukushi",
+  "text": "初めて外国へ行くので、＿＿＿楽しみです。",
+  "options": [
+   "とても",
+   "あまり",
+   "ぜんぜん",
+   "けっして"
+  ],
+  "answer": 0,
+  "explanation": "Benar: とても — sangat menantikan perjalanan pertama ke luar negeri.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 5 · Fukushi",
+  "text": "飛行機は＿＿＿遅れましたが、無事に着きました。",
+  "options": [
+   "ぜんぜん",
+   "少し",
+   "あまり",
+   "けっして"
+  ],
+  "answer": 1,
+  "explanation": "Benar: 少し — pesawat sedikit terlambat tetapi tiba dengan selamat.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 5 · Fukushi",
+  "text": "この町は＿＿＿静かで、住みやすいです。",
+  "options": [
+   "ぜんぜん",
+   "あまり",
+   "ずいぶん",
+   "けっして"
+  ],
+  "answer": 2,
+  "explanation": "Benar: ずいぶん — kota ini cukup/sangat tenang dan nyaman ditinggali.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 5 · Fukushi",
+  "text": "旅行の写真を＿＿＿見せてください。",
+  "options": [
+   "あまり",
+   "たまに",
+   "ぜんぜん",
+   "ぜひ"
+  ],
+  "answer": 3,
+  "explanation": "Benar: ぜひ — sungguh-sungguh meminta diperlihatkan foto perjalanan.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ },
+ {
+  "section": "Sesi 5 · Fukushi",
+  "text": "彼は＿＿＿外国で働いています。もう五年になります。",
+  "options": [
+   "やっと",
+   "ずっと",
+   "ぜひ",
+   "だんだん"
+  ],
+  "answer": 1,
+  "explanation": "Benar: ずっと — terus-menerus bekerja di luar negeri selama lima tahun.",
+  "image": null,
+  "passage": null,
+  "audio": null,
+  "transcript": null
+ }
+]
