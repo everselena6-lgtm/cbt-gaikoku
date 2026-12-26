@@ -97,10 +97,12 @@ async function unlock(resume){
  if(!resume&&v.length<13){$('msg').textContent='❌ Masukkan kode lengkap dari web utama (AKIRA-XXXX-XXXX).';return}
  $('msg').innerHTML='<span class="ok">⏳ Mengecek kode ke web utama…</span>';
  try{
+  if(!resume&&localStorage.getItem('gk_code')!==v){localStorage.removeItem('gk_token');localStorage.setItem('gk_code',v)}
   const {data}=await gateCall({code:resume?'':v,package:GATE_PKG,session_token:clientToken()});
   if(data&&data.ok){
    if(data.name)$('pname').value=data.name;
    localStorage.setItem('gk_session','1');localStorage.setItem('gk_name',$('pname').value);
+   if(!data.resumed)localStorage.removeItem('gk_state');
    localStorage.removeItem('gk_done');
    $('msg').innerHTML='<span class="ok">✅ Kode diterima! Gerbang terbuka…</span>';
    setTimeout(openExam,650);return;}
@@ -142,7 +144,7 @@ function confirmSubmit(){const left=ans.filter(a=>a===null).length;$('dlgText').
 function scrub(q){let t=q.explanation||'';const correct=q.options[q.answer];
  t=t.replace(/^Benar:\s*/,'');t=t.split(correct).join('pilihan yang tepat');
  t=t.replace(/Salah:/g,'Kenapa pilihan lain kurang tepat:');return t}
-function submit(){clearInterval(tick);localStorage.setItem('gk_done','1');localStorage.removeItem('gk_state');localStorage.removeItem('gk_session');$('exam').classList.add('hidden');
+function submit(){clearInterval(tick);localStorage.setItem('gk_done','1');['gk_state','gk_session','gk_token','gk_code'].forEach(k=>localStorage.removeItem(k));$('exam').classList.add('hidden');
  const JFT=[
   {key:'script',en:'Script and Vocabulary',jp:'文字と語彙',id:'Huruf & Kosakata',match:q=>q.section.startsWith('Sesi 1')||q.section.startsWith('Sesi 5')},
   {key:'conv',en:'Conversation and Expression',jp:'会話と表現',id:'Percakapan & Ungkapan',match:q=>q.section.startsWith('Sesi 3')},
